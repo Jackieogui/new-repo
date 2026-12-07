@@ -1,0 +1,12 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f410bb;
+  color: #8bf414;
+  font-family: Calibri, sans-serif;
+  font-size: larger;
+  font-weight: bolder;
+  max-width: 700px;
+  max-height: 900px;
+}
